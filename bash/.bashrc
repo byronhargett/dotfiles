@@ -4,6 +4,10 @@ case $- in
 *) return ;;
 esac
 
+set -o vi
+export EDITOR=vim
+export VISUAL=vim
+
 shopt -s checkwinsize
 
 shopt -s histappend
