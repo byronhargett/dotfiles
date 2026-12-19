@@ -39,6 +39,8 @@ if ! shopt -oq posix; then
   fi
 fi
 
+[ -f /usr/share/doc/fzf/examples/key-bindings.bash ] && source /usr/share/doc/fzf/examples/key-bindings.bash
+
 if command -v starship &>/dev/null; then
   eval "$(starship init bash)"
 fi
